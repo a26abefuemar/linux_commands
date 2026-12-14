@@ -1,4 +1,4 @@
-# 🛠️ Ubuntu Linux & Networking Command Cheatsheet
+# 🛠️ Ubuntu Linux Commands cheatsheet (Including some from Windows PowerShell)
 
 ## 📋 Table of Contents
 
