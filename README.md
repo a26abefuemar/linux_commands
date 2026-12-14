@@ -1,5 +1,13 @@
 # 🛠️ Ubuntu Linux & Networking Command Cheatsheet
 
+## 📋 Table of Contents
+
+- [1. User & Group Administration](#1-user--group-administration)
+- [2. Network Configuration & Netplan](#2-network-configuration--netplan)
+- [3. NetworkManager (`nmcli`) Management](#3-networkmanager-nmcli-management)
+- [4. Name Resolution, DNS & Hosts File](#4-name-resolution-dns--hosts-file)
+- [5. Service Diagnostics & Logs](#5-service-diagnostics--logs)
+
 ## 1. User & Group Administration
 
 | Command | Description / Function |
