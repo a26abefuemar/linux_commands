@@ -1,4 +1,4 @@
-# 🛠️ Ubuntu Linux & Networking Command Cheatsheet
+# 🛠️ Ubuntu Linux Commands cheatsheet (Including some from Windows PowerShell)
 
 ## 1. User & Group Administration
 
